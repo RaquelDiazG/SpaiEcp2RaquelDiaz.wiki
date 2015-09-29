@@ -7,11 +7,10 @@ Actualmente el proyecto consta de cuatro clases:
 * **DecimalCollection**, maneja una colección de valores decimales de tipo double
 * **Fraction**, maneja fracciones matemáticas
 
-## Ampliaciones (features) a realizar
-
-## Formato de las ampliaciones (features)
-
-## Plazos de las ampliaciones (features)
+## Ampliaciones / Features
+* [A realizar](https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features)
+* [Formato] (https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features)
+* [Plazos] (https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features)
 
 ## Comunicación
 * Siempre mediante `tickets`
