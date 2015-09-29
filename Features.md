@@ -1,6 +1,6 @@
-## Ampliaciones (features) a realizar
+## Ampliaciones a realizar
 
-## Formato de las ampliaciones (features)
+## Formato de las ampliaciones
 
-## Plazos de las ampliaciones (features)
+## Plazos de las ampliaciones
 
