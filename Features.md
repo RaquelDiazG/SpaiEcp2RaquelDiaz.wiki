@@ -1,5 +1,5 @@
 ## Formato de las ampliaciones
-Cada `programador `realizará tendrá asignado un ticket con la mejora y el test que debe realizar. Una vez que termine, añadirá una breve explicación en esta misma página de la wiki y pasará los tests. Si no hay errores, realizará la fusión con la rama develop y cerrará el ticket.
+Cada `programador `realizará tendrá asignado un ticket con la **mejora** y el **test** que debe realizar. Una vez que termine, añadirá una breve explicación en esta misma página de la **wiki** y **pasará los tests**. Si no hay errores, realizará la **fusión con la rama develop** y **cerrará el ticket**.
 
 Los commits tendrán el siguiente formato: 
 * Creado método XX en la clase XX
