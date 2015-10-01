@@ -9,41 +9,46 @@ Los **commits** tendrán el siguiente formato:
 
 ## Ampliaciones a realizar
 #### DecimalCollection
+* **Feature#10**
 ```javascript
 public double lower(){ ... }
 ```
 Devuelve el valor más bajo de la colección
 
-
+* **Feature#11**
 ```javascript
 public double average(){ ... }
 ```
 Devuelve la media aritmética de la colección
 
 #### Fraction
+* **Feature#12**
 ```javascript
 public boolean isProper(){ ... }
 ```
 Devuelve un valor booleano indicando si una fracción es propia. Una fracción es propia si el numerador es menor que el denominador.
 
+* **Feature#13**
 ```javascript
 public boolean isEquivalent(Fraction fraction){ ... }
 ```
 Devuelve un valor booleano indicando si dos fracciones son equivalentes. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios.
 
+* **Feature#14**
 ```javascript
 public boolean isGreater(Fraction fraction){ ... }
 ```
 Devuelve un booleano indicando si la primera fracción es mayor que la segunda.
 
 #### Point
+* **Feature#15**
 ```javascript
 public void setX(int x){ ... }
 public void setY(int y){ ... }
 ```
 Modificar las coordenadas del punto (X,Y)
 
-
+* **Feature#16**
 ```javascript
 public Point sum(Point point){ ... }
 ```
@@ -51,6 +56,7 @@ Devuelve un punto que es la suma del primer punto con el segundo. (x1,y1)+(x2,y2
 
 
 #### User
+* **Feature#17**
 ```javascript
 public void setNumber(int number){ ... }
 public void setName(String name){ ... }
@@ -58,7 +64,7 @@ public void setFamilyName(String familyName){ ... }
 ```
 Modificar los datos de un usuario (número, nombre y apellido)
 
-
+* **Feature#18**
 ```javascript
 public String toUppercase(){ ... }
 ```
