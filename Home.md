@@ -8,9 +8,9 @@ Actualmente el proyecto consta de cuatro clases:
 * **Fraction**, maneja fracciones matemáticas
 
 ## Ampliaciones / Features
-* [A realizar](https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features)
-* [Formato] (https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features)
-* [Plazos] (https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features)
+* [Formato] (https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features#formato-de-las-ampliaciones)
+* [A realizar](https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features#ampliaciones-a-realizar)
+* [Plazos] (https://github.com/RaquelDiazG/SpaiEcp2RaquelDiaz/wiki/Features#plazos-de-las-ampliaciones)
 
 ## Comunicación
 * Siempre mediante `tickets`
