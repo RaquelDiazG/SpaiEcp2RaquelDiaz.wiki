@@ -3,6 +3,7 @@ Cada `programador `realizará tendrá asignado un ticket con la **mejora** y el 
 
 La **rama** creada para realizar la mejora tendrá el siguiente formato: Feature#XX siendo XX el número del issue
 (Ej. Feature#16)
+
 Los **commits** tendrán el siguiente formato: 
 * Creado método XX en la clase XX
 * Creado test XX en la clase XX
