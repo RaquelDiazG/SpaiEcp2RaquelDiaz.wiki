@@ -9,35 +9,60 @@ Los **commits** tendrán el siguiente formato:
 
 ## Ampliaciones a realizar
 #### DecimalCollection
-`lower()`
+```javascript
+public double lower(){ ... }
+```
 Devuelve el valor más bajo de la colección
 
 
-`average()`
+```javascript
+public double average(){ ... }
+```
 Devuelve la media aritmética de la colección
 
 #### Fraction
-`isProper()`
+```javascript
+public boolean isProper(){ ... }
+```
 Devuelve un valor booleano indicando si una fracción es propia. Una fracción es propia si el numerador es menor que el denominador.
 
-`isEquivalent(Fraction fraction)`
+```javascript
+public boolean isEquivalent(Fraction fraction){ ... }
+```
 Devuelve un valor booleano indicando si dos fracciones son equivalentes. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios.
 
-`isGreater(Fraction fraction)`
+```javascript
+public boolean isGreater(Fraction fraction){ ... }
+```
 Devuelve un booleano indicando si la primera fracción es mayor que la segunda.
 
 #### Point
-`setX(int x)` `setY(int y)` Modificar las coordenadas del punto (X,Y)
+```javascript
+public void setX(int x){ ... }
+public void setY(int y){ ... }
+```
+Modificar las coordenadas del punto (X,Y)
 
 
-`sum(Point point)` Devuelve la suma del primer punto con el segundo. (x1,y1)+(x2,y2)=(x1+x2,y1+y2)=(z1,z2)
+```javascript
+public Point sum(Point point){ ... }
+```
+Devuelve un punto que es la suma del primer punto con el segundo. (x1,y1)+(x2,y2)=(x1+x2,y1+y2)=(z1,z2)
 
 
 #### User
-`setNumber(int number)``setName(String name)``setFamilyName(String familyName)` Modificar los datos de un usuario (número, nombre y apellido)
+```javascript
+public void setNumber(int number){ ... }
+public void setName(String name){ ... }
+public void setFamilyName(String familyName){ ... }
+```
+Modificar los datos de un usuario (número, nombre y apellido)
 
 
-`toUppercase()` Devuelve el valor con el que se llama en mayúsculas
+```javascript
+public String toUppercase(){ ... }
+```
+Devuelve el valor con el que se llama en mayúsculas
 
 ## Plazos de las ampliaciones
 * El `arquitecto `deberá tener el proyecto preparado para el día **1 de Octubre**
