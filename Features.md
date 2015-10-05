@@ -75,3 +75,9 @@ Devuelve el valor con el que se llama en mayúsculas
 * El `arquitecto `deberá tener el proyecto preparado para el día **1 de Octubre**
 * Los `programadores `deberán tener las mejoras acabadas para el día **6 de Octubre**
 * Del **6 al 8 de Octubre** se comprobará el buen funcionamiento de la ampliación y en caso de que haya errores, deberán ser solucionados en esos días para poder liberar la `release-1.0`
+
+
+
+### Programador Ricardo Sánchez
+* He creado los métodos isProper en la clase Fraction, lower en la clase DecimalCollection y los mutadores (ser) para la clase Point
+* He creado los test isProperTest en la clase FractionTest, lowerTest en la clase DecimalCollectionTest y el test settersTest en la clase PointTest.
